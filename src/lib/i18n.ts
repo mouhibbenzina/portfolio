@@ -66,6 +66,7 @@ export const dict = {
       details: "Details",
       viewSource: "View source",
       liveDemo: "Live demo",
+    apk: "Download APK",
       illustratedCover: "Illustrated cover — not a screenshot",
       moreFromGithub: "More from GitHub",
       moreFromGithubSub:
@@ -220,6 +221,7 @@ export const dict = {
       details: "Détails",
       viewSource: "Voir le code",
       liveDemo: "Démo live",
+    apk: "Télécharger l'APK",
       illustratedCover: "Couverture illustrée — pas une capture",
       moreFromGithub: "Plus depuis GitHub",
       moreFromGithubSub:
