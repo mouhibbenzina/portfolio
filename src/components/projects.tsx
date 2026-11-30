@@ -9,7 +9,7 @@ import type { GithubRepo } from "@/lib/github";
 import { usePref } from "./providers";
 import { SectionShell } from "./section";
 
-function Cover({ kind, alt }: { kind: "docs" | "farm" | "board"; alt: string }) {
+function Cover({ kind, alt }: { kind: "docs" | "farm" | "board" | "phone"; alt: string }) {
   return (
     <svg viewBox="0 0 480 280" className="h-full w-full" role="img" aria-label={alt}>
       <rect width="480" height="280" fill="var(--paper-2)" className="blueprint-grid" />
@@ -61,6 +61,23 @@ function Cover({ kind, alt }: { kind: "docs" | "farm" | "board"; alt: string }) 
             <circle cx="300" cy="118" r="10" fill="var(--surface)" />
             <line x1="356" y1="86" x2="300" y2="118" />
             <line x1="404" y1="134" x2="340" y2="202" />
+          </>
+        )}
+        {kind === "phone" && (
+          <>
+            <rect x="168" y="26" width="144" height="228" rx="26" fill="var(--surface)" />
+            <rect x="184" y="52" width="112" height="176" rx="12" fill="var(--paper-2)" />
+            <rect x="228" y="36" width="24" height="6" rx="3" fill="var(--ink)" stroke="none" />
+            <rect x="204" y="76" width="72" height="38" rx="7" fill="var(--signal)" />
+            <line x1="204" y1="132" x2="276" y2="132" />
+            <line x1="204" y1="150" x2="254" y2="150" />
+            <rect x="204" y="174" width="32" height="32" rx="5" />
+            <rect x="244" y="174" width="32" height="32" rx="5" />
+            <rect x="204" y="214" width="72" height="8" rx="4" fill="var(--ink)" stroke="none" />
+            <circle cx="356" cy="92" r="24" fill="var(--signal)" />
+            <path d="M347 92 h18 M356 83 v18" stroke="white" strokeWidth="5" />
+            <circle cx="118" cy="204" r="20" fill="var(--surface)" />
+            <path d="M110 204 h16 M118 196 v16" stroke="var(--signal)" strokeWidth="5" />
           </>
         )}
       </g>

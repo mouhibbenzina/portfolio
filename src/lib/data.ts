@@ -26,10 +26,22 @@ export type FeaturedProject = {
   subtitle: { en: string; fr: string };
   description: { en: string; fr: string };
   tags: string[];
-  cover: "docs" | "farm" | "board";
+  cover: "docs" | "farm" | "board" | "phone";
 };
 
 export const featuredProjects: FeaturedProject[] = [
+  {
+    slug: "clicktn",
+    repo: "clicktn",
+    title: "ClickTN",
+    subtitle: { en: "Native Mobile E-Commerce", fr: "E-Commerce Mobile Natif" },
+    description: {
+      en: "Native .NET MAUI Android store for Tunisia — bilingual catalog, cart, sandbox checkout, private orders, admin dashboard and Firebase sync.",
+      fr: "Boutique Android native en .NET MAUI pour la Tunisie — catalogue bilingue, panier, checkout sandbox, commandes privées, dashboard admin et synchronisation Firebase.",
+    },
+    tags: [".NET MAUI", "C#", "Firebase", "Firestore"],
+    cover: "phone",
+  },
   {
     slug: "zribaiq",
     repo: "ZribaIQ",
@@ -86,6 +98,9 @@ export const skills = [
   { short: "DevOps", full: "DevOps", hot: false },
   { short: "AI", full: "Artificial Intelligence", hot: false },
   { short: "Angular", full: "Angular", hot: false },
+  { short: "C#", full: "C# / .NET", hot: false },
+  { short: "MAUI", full: ".NET MAUI", hot: true },
+  { short: "Firebase", full: "Firebase", hot: false },
   { short: "MongoDB", full: "MongoDB", hot: true },
 ];
 

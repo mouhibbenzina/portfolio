@@ -43,7 +43,7 @@ export const dict = {
       highlight: "Currently open to new opportunities and collaborations.",
       chips: ["React.js", "Next.js", "TypeScript", "Laravel", "Node.js", "Mobile Apps"],
       stats: [
-        { value: "3", label: "featured projects", sub: "built to ship, not to demo" },
+        { value: "4", label: "featured projects", sub: "built to ship, not to demo" },
         { value: "18+", label: "technologies", sub: "and counting, every week" },
         { value: "13", label: "certifications", sub: "from Python to AI" },
         { value: "1", label: "mission", sub: "simplify human complexity" },
@@ -80,6 +80,7 @@ export const dict = {
         docs: "stacked documents behind a padlock and a role tree",
         farm: "a farm field with a sprout, a soil sensor and a yield chart",
         board: "a task board with cards and a sphere of connected team members",
+        phone: "a mobile phone showing an online store with a floating cart",
       },
     },
     github: {
@@ -196,7 +197,7 @@ export const dict = {
       highlight: "Actuellement ouvert à de nouvelles opportunités et collaborations.",
       chips: ["React.js", "Next.js", "TypeScript", "Laravel", "Node.js", "Apps Mobiles"],
       stats: [
-        { value: "3", label: "projets en vedette", sub: "faits pour livrer, pas pour démo" },
+        { value: "4", label: "projets en vedette", sub: "faits pour livrer, pas pour démo" },
         { value: "18+", label: "technologies", sub: "et ça continue chaque semaine" },
         { value: "13", label: "certifications", sub: "du Python à l'IA" },
         { value: "1", label: "mission", sub: "simplifier la complexité humaine" },
@@ -233,6 +234,7 @@ export const dict = {
         docs: "documents empilés derrière un cadenas et un arbre de rôles",
         farm: "un champ agricole avec une pousse, un capteur de sol et un graphique de rendement",
         board: "un tableau de tâches et une sphère de membres connectés",
+        phone: "un téléphone mobile affichant une boutique en ligne avec un panier flottant",
       },
     },
     github: {
