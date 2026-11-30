@@ -123,8 +123,13 @@ export function Projects({ repos }: { repos: GithubRepo[] | null }) {
 
   const featuredNames = featuredProjects.map((p) => p.repo.toLowerCase());
   const rest = (repos || [])
-    .filter((r) => !r.fork && !featuredNames.includes(r.name.toLowerCase()))
-    .slice(0, 8);
+    .filter(
+      (r) =>
+        !r.fork &&
+        !featuredNames.includes(r.name.toLowerCase()) &&
+        !["mouhibbenzina", "portfolio"].includes(r.name.toLowerCase()),
+    )
+    .slice(0, 12);
 
   return (
     <SectionShell
