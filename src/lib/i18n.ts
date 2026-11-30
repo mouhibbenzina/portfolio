@@ -39,7 +39,7 @@ export const dict = {
     },
     about: {
       heading: ["High-impact", "mobile & web", "applications"],
-      body: "Based in Zaghouan, Tunisia, I am a Software Engineer focused on shipping products people actually use: interactive web platforms, secure backend APIs and mobile experiences. I care about the details, from performance budgets and clean data models to interfaces that feel alive.",
+      body: "Based in Zaghouan, Tunisia, I am a 3rd-year DSI student (PFE) and full-stack developer focused on shipping products people actually use: interactive web platforms, secure backend APIs and mobile experiences. I care about the details, from performance budgets and clean data models to interfaces that feel alive.",
       highlight: "Currently open to new opportunities and collaborations.",
       chips: ["React.js", "Next.js", "TypeScript", "Laravel", "Node.js", "Mobile Apps"],
       stats: [
@@ -194,7 +194,7 @@ export const dict = {
     },
     about: {
       heading: ["Applications", "mobile & web", "à fort impact"],
-      body: "Basé à Zaghouan, je suis ingénieur logiciel orienté livraison de produits que les gens utilisent vraiment : plateformes web interactives, API back-end sécurisées et expériences mobiles. Je soigne les détails, des budgets de performance aux modèles de données propres, jusqu'aux interfaces qui semblent vivantes.",
+      body: "Basé à Zaghouan, je suis �tudiant DSI en 3�me ann�e (PFE) et d�veloppeur full-stack orient� livraison de produits que les gens utilisent vraiment : plateformes web interactives, API back-end sécurisées et expériences mobiles. Je soigne les détails, des budgets de performance aux modèles de données propres, jusqu'aux interfaces qui semblent vivantes.",
       highlight: "Actuellement ouvert à de nouvelles opportunités et collaborations.",
       chips: ["React.js", "Next.js", "TypeScript", "Laravel", "Node.js", "Apps Mobiles"],
       stats: [
