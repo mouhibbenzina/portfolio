@@ -2,7 +2,7 @@
 
 Personal portfolio of **Mouhib Benzina**, full-stack developer and computer-science student at ISET de Zaghouan. Built with Next.js 16, React 19, TypeScript and Tailwind CSS, with a dark/light theme, EN/FR switching, a client brief form and a projects grid that syncs public repositories from the GitHub API.
 
-**Live:** https://portfolio-six-delta-scf4iaazds.vercel.app
+**Live:** https://mouhib-benzina-mouhibbenzinas-projects.vercel.app
 
 ---
 
