@@ -46,12 +46,12 @@ export const featuredProjects: FeaturedProject[] = [
     slug: "zribaiq",
     repo: "ZribaIQ",
     title: "ZribaIQ",
-    subtitle: { en: "AI Quiz Platform", fr: "Plateforme de Quiz IA" },
+    subtitle: { en: "Quiz Platform", fr: "Plateforme de Quiz" },
     description: {
-      en: "AI-powered quiz application (NexaQuiz) — generates questions on any subject with Claude AI.",
-      fr: "Application de quiz propulsée par l'IA (NexaQuiz) — génère des questions sur n'importe quel sujet avec Claude AI.",
+      en: "NexaQuiz — Symfony quiz platform with 327 curated questions across 26 topics, difficulty levels, per-question timers and a session leaderboard.",
+      fr: "NexaQuiz — plateforme de quiz Symfony avec 327 questions réparties sur 26 thèmes, niveaux de difficulté, chronomètre par question et classement de session.",
     },
-    tags: ["Symfony", "PHP", "Claude AI"],
+    tags: ["Symfony", "PHP", "Docker"],
     cover: "docs",
   },
   {

@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio — Mouhib Benzina
 
-## Getting Started
+Personal portfolio of **Mouhib Benzina**, full-stack developer and computer-science student at ISET de Zaghouan. Built with Next.js 16, React 19, TypeScript and Tailwind CSS, with a dark/light theme, EN/FR switching, a client brief form and a projects grid that syncs public repositories from the GitHub API.
 
-First, run the development server:
+**Live:** https://portfolio-six-delta-scf4iaazds.vercel.app
+
+---
+
+## Features
+
+- **Featured projects** — curated cards for ClickTN, ZribaIQ, CleanTun and Club Africain App, each with a custom cover, stack tags and links.
+- **GitHub auto-sync** — public repositories are fetched and rendered automatically, with a short description, language and topics.
+- **Bilingual** — full English and French copy through a single i18n dictionary.
+- **Dark / light theme** — persisted preference, no flash on load.
+- **Client brief form** — structured project request with validation.
+- **Responsive layout** and subtle motion throughout.
+- **CV page** and printable version linked from the header.
+
+---
+
+## Stack
+
+| Layer | Technology |
+|---|---|
+| Framework | Next.js 16 (App Router) |
+| UI | React 19, TypeScript, Tailwind CSS 4 |
+| Motion | Framer Motion |
+| Data | GitHub REST API (server-side fetch, revalidated) |
+| Deployment | Vercel |
+
+---
+
+## Getting started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/mouhibbenzina/portfolio.git
+cd portfolio
+npm install
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Environment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Create `.env.local` if you want to raise the GitHub API rate limit:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```env
+GITHUB_TOKEN=ghp_your_token_here
+```
 
-## Learn More
+The token is optional: unauthenticated requests work but are limited to 60 requests per hour. Never commit `.env.local`.
 
-To learn more about Next.js, take a look at the following resources:
+### Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Command | Description |
+|---|---|
+| `npm run dev` | Development server |
+| `npm run build` | Production build |
+| `npm run start` | Serve the production build |
+| `npm run lint` | ESLint |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Project structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```text
+src/
+├── app/                  # App Router pages, layout, metadata
+├── components/           # Sections, cards, theme and language switchers
+└── lib/
+    ├── data.ts           # Featured projects, skills, certificates
+    └── i18n.ts           # EN / FR dictionary
+public/                   # Covers, certificates, CV assets
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+To add a featured project, append an entry to `featuredProjects` in `src/lib/data.ts` and provide a cover in `public/`. Remaining public repositories appear automatically through the GitHub sync.
+
+---
+
+## Deployment
+
+Push to `main` and Vercel builds automatically. Set `GITHUB_TOKEN` in the project's environment variables. The site is fully static except for the revalidated GitHub fetch.
+
+---
+
+## License
+
+Personal project — content and design © Mouhib Benzina.
